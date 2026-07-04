@@ -1,0 +1,129 @@
+site_name: Zebra Yazıcı Yönetimi — Teknik Dökümantasyon
+site_description: >-
+  Zebra yazıcılarının merkezî/uzaktan yönetimi üzerine resmi kaynaklardan
+  derlenmiş, doğrulanmış teknik araştırma ve mimari değerlendirme.
+site_author: MobileITM
+# GitHub Pages proje sitesi için: <kullanıcı-adın> ve repo adını kendine göre değiştir.
+site_url: https://KULLANICI-ADIN.github.io/zebra-printer-management/
+
+# Depoyu bağlarsan üst köşede GitHub linki çıkar (opsiyonel — kendi repona göre düzenle):
+# repo_url: https://github.com/KULLANICI-ADIN/zebra-printer-management
+# repo_name: zebra-printer-management
+
+docs_dir: docs
+
+theme:
+  name: material
+  language: tr
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: Karanlık moda geç
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Aydınlık moda geç
+  font:
+    text: Inter
+    code: JetBrains Mono
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.top
+    - navigation.tracking
+    - navigation.indexes
+    - navigation.footer
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.code.copy
+    - content.code.annotate
+    - content.tooltips
+  icon:
+    repo: fontawesome/brands/github
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      toc_depth: 3
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.caret
+  - pymdownx.tilde
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+plugins:
+  - search:
+      lang:
+        - tr
+        - en
+
+extra:
+  generator: false
+
+nav:
+  - Ana Sayfa: index.md
+  - 1. Tur — Temel:
+      - "01 · Genel Bakış & Ekosistem": 01-genel-bakis-ekosistem.md
+      - "02 · İletişim Kanalları & Portlar": 02-iletisim-kanallari-portlar.md
+      - "03 · SGD (Set-Get-Do) Referansı": 03-sgd-set-get-do.md
+      - "04 · ZPL Yönetim & Kontrol Komutları": 04-zpl-komutlari.md
+      - "05 · SNMP ile Yönetim": 05-snmp-yonetimi.md
+      - "06 · Neler Yönetilebilir? (Katalog)": 06-neler-yonetilebilir.md
+      - "07 · Durum Sorgulama & İzleme": 07-durum-izleme.md
+      - "08 · Firmware Yönetimi": 08-firmware-yonetimi.md
+      - "09 · Yazıcı Keşfi (Discovery)": 09-kesif.md
+      - "10 · Güvenlik: EU RED & Protected Mode": 10-guvenlik-eu-red-protected-mode.md
+      - "11 · Bulut Yönetimi": 11-bulut-yonetimi.md
+      - "12 · SDK'lar & Programatik Yönetim": 12-sdk-programatik.md
+      - "13 · Mobil Yazıcılar & Bluetooth": 13-mobil-bluetooth.md
+      - "14 · Rakip Analizi: Spooler": 14-rakip-analizi-spooler.md
+      - "15 · Yol Haritası (Öneri)": 15-yol-haritasi.md
+      - "16 · Araştırma Notları: Eksikler": 16-arastirma-notlari-eksikler.md
+  - 2. Tur — Derin / Mimari:
+      - "17 · PPME / Nucleus / ZDS API + Mimari": 17-ppme-nucleus-api-mimari.md
+      - "18 · MQTT & Push Mimarisi": 18-mqtt-push-mimarisi.md
+      - "19 · Sertifika Yaşam Döngüsü": 19-sertifika-yasam-dongusu.md
+      - "20 · Cihaz Tanımlama: Model→OID": 20-cihaz-tanimlama-oid-haritasi.md
+      - "21 · Legacy & Çok-Vendor": 21-legacy-ve-cok-vendor.md
+      - "22 · Config Profil / Drift / Audit": 22-config-profil-drift-audit.md
+      - "23 · Enrollment / Onboarding": 23-enrollment-onboarding.md
+      - "24 · Baskı İşi / Spool & Driverless": 24-baski-isi-spool-yonetimi.md
+      - "25 · Ölçek/Performans & Analitik": 25-olcek-performans-analitik.md
+      - "26 · PrintSecure Derinlemesine": 26-printsecure-derinlemesine.md
+      - "27 · Mimari Değerlendirme ve Öneri": 27-mimari-kararlar-ve-yol-haritasi-guncelleme.md
+  - Kaynakça: kaynaklar.md
