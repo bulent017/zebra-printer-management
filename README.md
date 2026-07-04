@@ -4,7 +4,7 @@ Bu depo, **Zebra yazıcılarının merkezi/uzaktan yönetimi** üzerine, ağırl
 
 > **Bağlam:** Bir MDM firması olarak, ağa bağlı (WiFi) Zebra yazıcı filosunu (~432 adet ZQ630 Plus) merkezî olarak yönetecek güvenli ve ölçeklenebilir bir platform tasarlamak. Araştırma önce **SNMP** ekseninde başlamış, ardından tüm yönetim kanallarını (SGD/ZPL over TCP, FTP/Mirror, Weblink/bulut, Android/Bluetooth) kapsayacak şekilde genişletilmiştir.
 
-Sonraki iş: Bu bilgileri **GitHub Pages'te yayınlanabilir bir front-end** ile dökümantasyon sitesine dönüştürmek.
+
 
 ---
 
